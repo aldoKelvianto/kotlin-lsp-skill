@@ -1,0 +1,5 @@
+# kotlin-lsp's own caches/indexes and logs (regenerable)
+evidence/out/system/
+__pycache__/
+*.pyc
+.pytest_cache/
